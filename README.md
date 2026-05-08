@@ -1,12 +1,13 @@
 # Cyclistic Bike-Share Case Study 🚲
 
-Welcome to my Capstone Project for the **Google Data Analytics Professional Certificate**. This project analyzes historical bike-trip data from a fictional company, *Cyclistic*, to understand how different types of riders use the service and to recommend data-driven marketing strategies.
+Welcome to my Capstone Project for the **Google Data Analytics Professional Certificate**. This project analyzes historical bike-trip data from a fictional company, _Cyclistic_, to understand how different types of riders use the service and to recommend data-driven marketing strategies.
 
 ## 🎯 The Business Task
 
 The primary goal of this analysis is to identify key differences between **casual riders** and **annual members** to help the marketing team design a strategy to convert casual riders into annual members.
 
 **Key Questions Answered:**
+
 1. How do annual members and casual riders use Cyclistic bikes differently?
 2. Why would casual riders buy Cyclistic annual memberships?
 3. How can Cyclistic use digital media to influence casual riders to become members?
@@ -29,7 +30,7 @@ This repository is organized to follow the six phases of the Data Analysis proce
 - **`/Documentation`**: Contains the original Case Study PDF guidelines.
 - **`dashbord.png`**: A preview snapshot of the visualization dashboard.
 
-*(Note: The raw trip data files located in the `Datasets` folder are ignored from this repository due to GitHub's file size limits.)*
+_(Note: The raw trip data files located in the `Datasets` folder are ignored from this repository due to GitHub's file size limits.)_
 
 ## 🛠️ Tools Used
 
@@ -48,6 +49,3 @@ This repository is organized to follow the six phases of the Data Analysis proce
 1. **"Weekend Warrior" Membership:** Introduce a new membership tier specifically for weekend use, or offer a discounted annual membership highlighting weekend benefits.
 2. **Cost-Benefit Campaign:** Develop a marketing campaign that illustrates the cost savings of an annual membership for long trips (exceeding 20 minutes).
 3. **Seasonal Promotions:** Launch a "Summer Member" early-bird discount in May to capture casual riders at the start of their peak usage season.
-
----
-*Created by Waleed. Feel free to explore the code and documentation!*
