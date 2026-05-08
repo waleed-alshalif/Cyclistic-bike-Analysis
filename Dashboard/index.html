@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cyclistic Bike-Share Analysis Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Cyclistic <span class="accent">Analysis</span> Dashboard</h1>
+        </header>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <h3>Total Rides</h3>
+                <div class="val">5.85M</div>
+                <div class="desc">Combined dataset</div>
+            </div>
+            <div class="stat-card casual">
+                <h3>Casual Avg. Duration</h3>
+                <div class="val">28.5 min</div>
+                <div class="desc">Leisure patterns</div>
+            </div>
+            <div class="stat-card member">
+                <h3>Member Avg. Duration</h3>
+                <div class="val">12.5 min</div>
+                <div class="desc">Routine patterns</div>
+            </div>
+        </div>
+
+        <div class="charts-grid">
+            <div class="chart-container">
+                <h2>Ride Volume by Day</h2>
+                <canvas id="volumeChart"></canvas>
+            </div>
+            <div class="chart-container">
+                <h2>Average Duration by Day</h2>
+                <canvas id="durationChart"></canvas>
+            </div>
+            <div class="chart-container wide">
+                <h2>Member vs Casual Proportion</h2>
+                <canvas id="proportionChart"></canvas>
+            </div>
+        </div>
+
+        <footer>
+            <p>&copy; 2024 Cyclistic Marketing Analytics Team</p>
+        </footer>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
